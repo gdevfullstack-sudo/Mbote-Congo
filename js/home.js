@@ -2,10 +2,10 @@
   const featuredIds = ['basilique-sainte-anne', 'memorial-brazza', 'rapides-du-congo', 'marche-total', 'zoolandia', 'lesio-louna'];
   const CAROUSEL_INTERVAL_MS = 3400;
   const destinations = [
-    { id: 'brazzaville', name: 'Brazzaville', kicker: 'La capitale au bord du Congo', visual: 'assets/corniche_Brazzaville.jpg' },
-    { id: 'pointe-noire', name: 'Pointe-Noire', kicker: 'Escapade littorale et horizons atlantiques', visual: 'assets/places/pointe-noire-downtown.jpg' },
-    { id: 'oyo', name: 'Oyo', kicker: 'Une escale entre l’Alima et les terres du Congo', visual: 'assets/places/oyo-alima.jpg' },
-    { id: 'ouesso', name: 'Ouesso', kicker: 'Une porte vers les grands espaces du nord', visual: 'assets/places/ouesso.jpg' },
+    { id: 'brazzaville', name: 'Brazzaville', kicker: 'La capitale au bord du Congo', visual: 'assets/places/brazzaville.webp' },
+    { id: 'pointe-noire', name: 'Pointe-Noire', kicker: 'Escapade littorale et horizons atlantiques', visual: 'assets/places/pointe-noire-downtown.webp' },
+    { id: 'oyo', name: 'Oyo', kicker: 'Une escale entre l’Alima et les terres du Congo', visual: 'assets/places/oyo-alima.webp' },
+    { id: 'ouesso', name: 'Ouesso', kicker: 'Une porte vers les grands espaces du nord', visual: 'assets/places/ouesso.webp' },
   ];
 
   const renderCategories = (data) => {
@@ -44,11 +44,17 @@
     let active = 0;
     let timer = null;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ensureSlideImage = (index) => {
+      const slide = slides.children[index];
+      if (!slide || slide.dataset.loaded === 'true') return;
+      slide.style.setProperty('--slide-image', `url("${destinations[index].visual}")`);
+      slide.dataset.loaded = 'true';
+    };
     const paint = () => {
       const destination = destinations[active];
       const count = data.sites.filter((site) => String(site.ville || '').toLocaleLowerCase('fr-FR') === destination.id).length;
       if (!slides.children.length) {
-        slides.innerHTML = destinations.map((item, index) => `<div class="destination-slide ${index === active ? 'is-active' : ''}" style="--slide-image:url('${item.visual}')" aria-hidden="${index !== active}"></div>`).join('');
+        slides.innerHTML = destinations.map((item, index) => `<div class="destination-slide ${index === active ? 'is-active' : ''}" data-image="${item.visual}" style="--slide-image:none" aria-hidden="${index !== active}"></div>`).join('');
       } else {
         [...slides.children].forEach((slide, index) => {
           const isActive = index === active;
@@ -56,6 +62,8 @@
           slide.setAttribute('aria-hidden', String(!isActive));
         });
       }
+      ensureSlideImage(active);
+      window.setTimeout(() => ensureSlideImage((active + 1) % destinations.length), 250);
       dots.innerHTML = destinations.map((item, index) => `<button class="carousel-dot ${index === active ? 'is-active' : ''}" type="button" role="tab" aria-selected="${index === active}" aria-label="Afficher ${item.name}" data-slide="${index}"></button>`).join('');
       const title = MboteApp.$('#hero-title');
       const lede = MboteApp.$('#hero-lede');
