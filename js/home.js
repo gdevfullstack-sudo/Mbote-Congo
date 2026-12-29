@@ -1,10 +1,11 @@
 (() => {
   const featuredIds = ['basilique-sainte-anne', 'memorial-brazza', 'rapides-du-congo', 'marche-total', 'zoolandia', 'lesio-louna'];
+  const CAROUSEL_INTERVAL_MS = 3400;
   const destinations = [
-    { id: 'brazzaville', name: 'Brazzaville', kicker: 'La capitale au bord du Congo', visual: 'assets/brazzaville.svg' },
-    { id: 'pointe-noire', name: 'Pointe-Noire', kicker: 'Escapade littorale et horizons atlantiques', visual: 'assets/pointe-noire.svg' },
-    { id: 'oyo', name: 'Oyo', kicker: 'Une escale à documenter dans les terres du Congo', visual: 'assets/oyo.svg' },
-    { id: 'ouesso', name: 'Ouesso', kicker: 'Une porte vers les grands espaces du nord', visual: 'assets/ouesso.svg' },
+    { id: 'brazzaville', name: 'Brazzaville', kicker: 'La capitale au bord du Congo', visual: 'assets/corniche_Brazzaville.jpg' },
+    { id: 'pointe-noire', name: 'Pointe-Noire', kicker: 'Escapade littorale et horizons atlantiques', visual: 'assets/places/pointe-noire-downtown.jpg' },
+    { id: 'oyo', name: 'Oyo', kicker: 'Une escale entre l’Alima et les terres du Congo', visual: 'assets/places/oyo-alima.jpg' },
+    { id: 'ouesso', name: 'Ouesso', kicker: 'Une porte vers les grands espaces du nord', visual: 'assets/places/ouesso.jpg' },
   ];
 
   const renderCategories = (data) => {
@@ -28,7 +29,7 @@
     if (!grid) return;
     grid.innerHTML = destinations.map((destination, index) => {
       const count = data.sites.filter((site) => String(site.ville || '').toLocaleLowerCase('fr-FR') === destination.id).length;
-      return `<a class="destination-card reveal" style="--reveal-delay:${index * 70}ms" href="sites.html?ville=${destination.id}"><img src="${destination.visual}" width="1200" height="800" loading="lazy" alt="Visuel graphique de ${destination.name}, photographie locale à valider"><span class="destination-card-overlay"></span><span class="destination-card-content"><span class="eyebrow">${count ? `${count} lieu(x) disponible(s)` : 'Contenu bientôt disponible'}</span><strong>${destination.name}</strong><span>${destination.kicker}</span></span></a>`;
+      return `<a class="destination-card reveal" style="--reveal-delay:${index * 70}ms" href="sites.html?ville=${destination.id}"><img src="${destination.visual}" width="1200" height="800" loading="lazy" alt="Photo de ${destination.name}, République du Congo"><span class="destination-card-overlay"></span><span class="destination-card-content"><span class="eyebrow">${count ? `${count} lieu(x) disponible(s)` : 'Contenu bientôt disponible'}</span><strong>${destination.name}</strong><span>${destination.kicker}</span></span></a>`;
     }).join('');
   };
 
@@ -72,7 +73,7 @@
       dots.querySelectorAll('[data-slide]').forEach((button) => button.addEventListener('click', () => { active = Number(button.dataset.slide); paint(); restart(); }));
     };
     const stop = () => { if (timer) window.clearInterval(timer); timer = null; };
-    const start = () => { if (reduceMotion) return; stop(); timer = window.setInterval(() => { active = (active + 1) % destinations.length; paint(); }, 3500); };
+      const start = () => { if (reduceMotion) return; stop(); timer = window.setInterval(() => { active = (active + 1) % destinations.length; paint(); }, CAROUSEL_INTERVAL_MS); };
     const restart = () => start();
     prev.addEventListener('click', () => { active = (active - 1 + destinations.length) % destinations.length; paint(); restart(); });
     next.addEventListener('click', () => { active = (active + 1) % destinations.length; paint(); restart(); });

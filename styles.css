@@ -208,7 +208,7 @@ body.is-leaving { animation: page-leave .22s ease forwards; pointer-events: none
 /* National destination carousel */
 .destination-carousel { isolation: isolate; }
 .destination-slides, .destination-slide { position: absolute; inset: 0; }
-.destination-slide { z-index: 0; opacity: 0; background: radial-gradient(circle at 74% 28%, rgba(242,194,48,.28), transparent 24%), linear-gradient(135deg, rgba(0,154,68,.75), rgba(4,35,25,.98)); background-image: var(--slide-image), radial-gradient(circle at 74% 28%, rgba(242,194,48,.28), transparent 24%), linear-gradient(135deg, rgba(0,154,68,.75), rgba(4,35,25,.98)); background-size: 38% auto, auto, auto; background-position: 78% 42%, center, center; background-repeat: no-repeat; filter: saturate(.7); transform: scale(1.08); transition: opacity 1.2s cubic-bezier(.2,.65,.2,1), transform 3.5s cubic-bezier(.2,.65,.2,1); }
+.destination-slide { z-index: 0; opacity: 0; background: radial-gradient(circle at 74% 28%, rgba(242,194,48,.28), transparent 24%), linear-gradient(135deg, rgba(0,154,68,.75), rgba(4,35,25,.98)); background-image: var(--slide-image), radial-gradient(circle at 74% 28%, rgba(242,194,48,.28), transparent 24%), linear-gradient(135deg, rgba(0,154,68,.75), rgba(4,35,25,.98)); background-size: cover, auto, auto; background-position: center, center, center; background-repeat: no-repeat; filter: saturate(.7); transform: scale(1.08); transition: opacity 1.2s cubic-bezier(.2,.65,.2,1), transform 3.5s cubic-bezier(.2,.65,.2,1); }
 .destination-slide.is-active { opacity: .52; transform: scale(1); }
 .destination-carousel .hero-content { z-index: 3; }
 .carousel-controls { position: absolute; z-index: 4; right: max(36px, calc((100vw - var(--max)) / 2)); bottom: 52px; display: flex; align-items: center; gap: 10px; }
@@ -230,7 +230,7 @@ body.is-leaving { animation: page-leave .22s ease forwards; pointer-events: none
 .filter-group[hidden] { display: none; }
 @media (min-width: 620px) { .destination-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; } }
 @media (min-width: 841px) { .destination-grid { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 619px) { .carousel-controls { right: 18px; bottom: 24px; } .hero-content { padding-bottom: 118px; } .hero-note { margin-top: 30px; } .destination-slide { background-size: 56% auto, auto, auto; background-position: 50% 28%, center, center; } }
+@media (max-width: 619px) { .carousel-controls { right: 18px; bottom: 24px; } .hero-content { padding-bottom: 118px; } .hero-note { margin-top: 30px; } .destination-slide { background-size: cover, auto, auto; background-position: center, center, center; } }
 @media (prefers-reduced-motion: reduce) { .destination-slide { transition: opacity .01ms; transform: none; } .destination-card img { transition: none; } }
 
 /* Hero text transitions: each destination gets a fresh, readable entrance. */
