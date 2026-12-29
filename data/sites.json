@@ -33,7 +33,7 @@
       "budget": "Environ 1 000–2 000 FCFA par personne",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/memorial-brazza.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Brazzaville"
@@ -81,7 +81,7 @@
       "budget": "Entrée généralement gratuite ; offrande facultative",
       "niveau": "Gratuit",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Brazzaville"
@@ -193,7 +193,7 @@
       "budget": "Environ 1 000–3 000 FCFA par personne",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/nature.svg",
+      "photo": "assets/places/sites/zoolandia.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Brazzaville"
@@ -209,7 +209,7 @@
       "budget": "Transport et éventuels frais locaux, environ 2 000–10 000 FCFA",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/nature.svg",
+      "photo": "assets/places/sites/rapides-du-congo.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Brazzaville"
@@ -225,7 +225,7 @@
       "budget": "Excursion généralement à partir d’environ 50 000 FCFA selon agence et transport",
       "niveau": "$$$",
       "site_web": "",
-      "photo": "assets/nature.svg",
+      "photo": "assets/places/sites/lesio-louna.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Lesio-Louna"
@@ -257,7 +257,7 @@
       "budget": "Libre selon achats ; prévoir environ 5 000–30 000 FCFA",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/marches-quartiers.svg",
+      "photo": "assets/places/sites/marche-total.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "ville": "Brazzaville"

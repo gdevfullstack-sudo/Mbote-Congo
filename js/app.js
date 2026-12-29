@@ -72,7 +72,7 @@
   const mediaMarkup = (site = {}, extraClass = '') => {
     const photo = safeHref(site.photo);
     if (!photo) return `<div class="card-media ${extraClass}">${placeholderMarkup(site.nom, site.categorie)}</div>`;
-    return `<div class="card-media ${extraClass}"><img src="${escapeHtml(photo)}" width="960" height="640" loading="lazy" alt="${escapeHtml(site.nom || 'Lieu touristique au Congo')}" /></div>`;
+    return `<div class="card-media ${extraClass}"><img src="${escapeHtml(photo)}" width="960" height="640" loading="lazy" decoding="async" alt="${escapeHtml(site.nom || 'Lieu touristique au Congo')}" /></div>`;
   };
 
   const cardMarkup = (site = {}, index = 0) => {
