@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "Mbote Brazza" },
+    { "path": "/index.html", "title": "Mbote Brazza" },
+    { "path": "/sites.html", "title": "Les sites — Mbote Brazza" },
+    { "path": "/site.html", "title": "Fiche lieu — Mbote Brazza" },
+    { "path": "/infos-pratiques.html", "title": "Infos pratiques — Mbote Brazza" },
+    { "path": "/a-propos.html", "title": "À propos — Mbote Brazza" }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" aria-label="Illustration Oyo">
+  <rect width="800" height="600" fill="#FAF7F0"/>
+  <circle cx="700" cy="150" r="80" fill="#F2C230" opacity=".9"/>
+  <path d="M0 380 Q 300 320 600 380 T 800 380 V 600 H 0 Z" fill="#0B3D2E"/>
+  <path d="M250 420 L 400 260 L 550 420 Z" fill="#009A44" opacity=".85"/>
+  <rect x="30" y="480" width="160" height="60" fill="#FFF" rx="8"/>
+  <text x="110" y="520" font-family="Poppins, sans-serif" font-size="32" font-weight="700" fill="#0B3D2E" text-anchor="middle">Oyo</text>
+  <text x="110" y="550" font-family="Inter, sans-serif" font-size="16" fill="#4A554D" text-anchor="middle">Éscale dans les terres du Congo</text>
+</svg>
