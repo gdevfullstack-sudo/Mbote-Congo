@@ -36,7 +36,8 @@
       "photo": "assets/places/sites/memorial-brazza.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": false
     },
     {
       "id": "musee-national-congo",
@@ -49,10 +50,11 @@
       "budget": "Environ 1 000–3 000 FCFA par personne",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "galerie-musee-bassin-congo",
@@ -65,10 +67,11 @@
       "budget": "Environ 1 000–3 000 FCFA par personne",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "basilique-sainte-anne",
@@ -84,7 +87,8 @@
       "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": false
     },
     {
       "id": "cathedrale-sacre-coeur",
@@ -97,10 +101,11 @@
       "budget": "Entrée généralement gratuite",
       "niveau": "Gratuit",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "case-de-gaulle-phare-brazza",
@@ -113,10 +118,11 @@
       "budget": "Visite extérieure gratuite ; accès intérieur selon autorisation",
       "niveau": "Gratuit",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "maison-charles-de-gaulle",
@@ -129,10 +135,11 @@
       "budget": "Environ 1 000–2 000 FCFA si visite organisée",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "ecole-peinture-poto-poto",
@@ -145,10 +152,11 @@
       "budget": "Gratuit à environ 2 000 FCFA selon exposition",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "galerie-konongo",
@@ -161,10 +169,11 @@
       "budget": "Gratuit à environ 5 000 FCFA selon événement",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "institut-francais-congo",
@@ -177,10 +186,11 @@
       "budget": "Souvent gratuit ; spectacles environ 2 000–10 000 FCFA",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/culture-histoire.svg",
+      "photo": "assets/places/sites/basilique-sainte-anne.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "zoolandia",
@@ -196,7 +206,8 @@
       "photo": "assets/places/sites/zoolandia.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": false
     },
     {
       "id": "rapides-du-congo",
@@ -212,7 +223,8 @@
       "photo": "assets/places/sites/rapides-du-congo.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": false
     },
     {
       "id": "lesio-louna",
@@ -228,7 +240,8 @@
       "photo": "assets/places/sites/lesio-louna.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Lesio-Louna"
+      "ville": "Lesio-Louna",
+      "photo_is_illustration": false
     },
     {
       "id": "chutes-loufoulakari",
@@ -241,10 +254,11 @@
       "budget": "Excursion généralement à partir d’environ 30 000 FCFA selon transport et guide",
       "niveau": "$$$",
       "site_web": "",
-      "photo": "assets/nature.svg",
+      "photo": "assets/places/congo-river-mossaka.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Loufoulakari"
+      "ville": "Loufoulakari",
+      "photo_is_illustration": true
     },
     {
       "id": "marche-total",
@@ -260,7 +274,8 @@
       "photo": "assets/places/sites/marche-total.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": false
     },
     {
       "id": "marche-moungali",
@@ -273,10 +288,11 @@
       "budget": "Libre selon achats",
       "niveau": "$",
       "site_web": "",
-      "photo": "assets/marches-quartiers.svg",
+      "photo": "assets/places/sites/marche-total.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "quartier-poto-poto",
@@ -289,10 +305,11 @@
       "budget": "Repas et boissons environ 3 000–15 000 FCFA",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/marches-quartiers.svg",
+      "photo": "assets/places/sites/marche-total.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "front-fleuve-bacongo",
@@ -305,10 +322,11 @@
       "budget": "Environ 3 000–15 000 FCFA",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/marches-quartiers.svg",
+      "photo": "assets/places/sites/marche-total.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "feu-des-saveurs",
@@ -321,10 +339,11 @@
       "budget": "Environ 15 000–30 000 FCFA par personne",
       "niveau": "$$$",
       "site_web": "",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "la-pirogue",
@@ -337,10 +356,11 @@
       "budget": "Environ 10 000–25 000 FCFA par personne",
       "niveau": "$$$",
       "site_web": "https://lapiroguecongo.com",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "lhippocampe",
@@ -353,11 +373,12 @@
       "budget": "Environ 8 000–20 000 FCFA par personne",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
       "contact": "hotresthippocampe@yahoo.fr",
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "pichichi-sportsbar",
@@ -370,10 +391,11 @@
       "budget": "Environ 3 000–10 000 FCFA par personne",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "diamant-noir",
@@ -386,10 +408,11 @@
       "budget": "Environ 5 000–20 000 FCFA par personne",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "espace-zao",
@@ -402,10 +425,11 @@
       "budget": "Environ 3 000–15 000 FCFA selon activité",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/restaurants-bars.svg",
+      "photo": "assets/places/pointe-noire-downtown.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "golf-club-brazzaville",
@@ -418,10 +442,11 @@
       "budget": "Green fee et services variables ; prévoir un budget élevé",
       "niveau": "$$$",
       "site_web": "",
-      "photo": "assets/sports-loisirs.svg",
+      "photo": "assets/places/ouesso.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Brazzaville"
+      "ville": "Brazzaville",
+      "photo_is_illustration": true
     },
     {
       "id": "complexe-sportif-kintele",
@@ -434,10 +459,11 @@
       "budget": "Dépend de l’événement ou de l’activité",
       "niveau": "$$",
       "site_web": "",
-      "photo": "assets/sports-loisirs.svg",
+      "photo": "assets/places/ouesso.webp",
       "adresse_provisoire": true,
       "horaires_provisoires": true,
-      "ville": "Kintélé"
+      "ville": "Kintélé",
+      "photo_is_illustration": true
     }
   ]
 }
