@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réserver un trajet — CongoTrip</title>
+  <meta name="description" content="Choisis ton mode de transport (avion ou bus), ta compagnie et génère ton billet électronique sur CongoTrip.">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/companies.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body>
+  <header class="ct-header">
+    <div class="container ct-header-inner">
+      <a class="ct-brand" href="index.html">
+        <img src="logo.svg" alt="">
+        <span>CongoTrip</span>
+      </a>
+      <nav class="ct-nav" aria-label="Navigation principale">
+        <a href="index.html#agences">Agences</a>
+        <a href="reserver.html" class="is-active">Réservation</a>
+        <a href="billets.html">Mes billets<span data-ticket-count></span></a>
+        <a href="../congo-stay/index.html">Congo Stay ↗</a>
+        <a href="../index.html">Mboté Congo ↗</a>
+      </nav>
+      <a class="ct-btn ct-btn--outline ct-header-action" href="index.html">← Accueil</a>
+      <button type="button" class="ct-menu-btn" id="ct-menu-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="ct-mobile-drawer" id="ct-mobile-drawer">
+      <div class="container">
+        <nav aria-label="Menu mobile">
+          <a href="index.html#agences">Agences</a>
+          <a href="reserver.html">Réservation</a>
+          <a href="billets.html">Mes billets<span data-ticket-count></span></a>
+          <a href="../congo-stay/index.html">Congo Stay ↗</a>
+          <a href="../index.html">Mboté Congo ↗</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="ct-section" style="padding-top:40px">
+      <div class="container" id="ct-booking-root"></div>
+    </section>
+  </main>
+
+  <footer class="ct-footer">
+    <div class="container">
+      <div class="ct-footer-bottom" style="margin-top:0;padding-top:0;border-top:0">
+        <span>© <span class="ct-year"></span> CongoTrip · Mboté Congo</span>
+        <a href="../congo-stay/index.html" style="color:var(--sky);font-weight:600">Voir les logements sur Congo Stay ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

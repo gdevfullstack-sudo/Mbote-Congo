@@ -4,7 +4,11 @@
   "private": true,
   "description": "Mbote Brazza — Brazzaville à portée de clic",
   "scripts": {
-    "start": "npx serve -l 3000 .",
-    "dev": "npx serve -l 3000 ."
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Static site ready')\""
+  },
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }

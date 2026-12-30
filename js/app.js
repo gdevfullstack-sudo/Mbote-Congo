@@ -24,13 +24,22 @@
 
   const loadData = async () => {
     if (cache.data) return cache.data;
+    if (window.location.protocol === 'file:' && window.MBOTE_SITES_DATA) {
+      cache.data = normalizeData(window.MBOTE_SITES_DATA);
+      window.dispatchEvent(new CustomEvent('mbote:data-ready', { detail: cache.data }));
+      return cache.data;
+    }
     try {
       const response = await fetch('data/sites.json', { headers: { Accept: 'application/json' } });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       cache.data = normalizeData(await response.json());
     } catch (error) {
-      console.warn('Mbote Brazza: data/sites.json indisponible.', error);
-      cache.data = { categories: [], sites: [], dataMissing: true };
+      if (window.MBOTE_SITES_DATA) {
+        cache.data = normalizeData(window.MBOTE_SITES_DATA);
+      } else {
+        console.warn('Mboté Congo: data/sites.json indisponible.', error);
+        cache.data = { categories: [], sites: [], dataMissing: true };
+      }
     }
     window.dispatchEvent(new CustomEvent('mbote:data-ready', { detail: cache.data }));
     return cache.data;
@@ -63,7 +72,7 @@
     return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><path d="M12 12.5c-2.5-1.1-3.6-2.8-3.8-4.5 2.1.3 3.5 1.4 3.8 3.3 1-2.1 2.2-3.1 4-3.6-.2 2.1-1.4 3.8-4 4.8Z"/></svg>';
   };
 
-  const placeholderMarkup = (label = 'Mbote Brazza', category = '') => `
+  const placeholderMarkup = (label = 'Mboté Congo', category = '') => `
     <div class="media-placeholder" role="img" aria-label="${escapeHtml(label)}">
       <span class="placeholder-icon">${categoryIcon(category)}</span>
       <span class="placeholder-word">Mbote</span>

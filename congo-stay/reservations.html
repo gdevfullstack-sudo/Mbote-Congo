@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes réservations — Congo Stay</title>
+  <meta name="description" content="Consulte et gère tes demandes de séjour enregistrées sur Congo Stay.">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/stays.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/reservations.js" defer></script>
+</head>
+<body>
+  <header class="cs-header">
+    <div class="container cs-header-inner">
+      <a class="cs-brand" href="index.html">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 23V12a9 9 0 0 1 18 0v11" />
+          <path d="M3 23h22" />
+          <path d="M10 23v-6a4 4 0 0 1 8 0v6" />
+        </svg>
+        <span>Congo Stay</span>
+      </a>
+      <nav class="cs-nav" aria-label="Navigation principale">
+        <a href="index.html#catalogue">Hébergements</a>
+        <a href="index.html#villes">Villes</a>
+        <a href="reservations.html" class="is-active">Mes réservations<span data-res-count></span></a>
+        <a href="../congo-trip/index.html">CongoTrip ↗</a>
+        <a href="../index.html">Mboté Congo ↗</a>
+      </nav>
+      <a class="cs-btn cs-btn--primary cs-header-action" href="index.html#catalogue">Nouveau séjour</a>
+      <button type="button" class="cs-menu-btn" id="cs-menu-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="cs-mobile-drawer" id="cs-mobile-drawer">
+      <div class="container">
+        <nav aria-label="Menu mobile">
+          <a href="index.html#catalogue">Hébergements</a>
+          <a href="index.html#villes">Villes</a>
+          <a href="reservations.html">Mes réservations<span data-res-count></span></a>
+          <a href="../congo-trip/index.html">CongoTrip (Bus &amp; Avion) ↗</a>
+          <a href="../index.html">Retour à Mboté Congo ↗</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-section" style="padding-top:40px">
+      <div class="container">
+        <div class="cs-section-head">
+          <div>
+            <h1>Mes réservations.</h1>
+            <p>Retrouve ici toutes les demandes de séjour enregistrées sur cet appareil.</p>
+          </div>
+          <a class="cs-btn cs-btn--outline" href="index.html#catalogue">Explorer les hébergements</a>
+        </div>
+        <div id="cs-res-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="container">
+      <div class="cs-footer-bottom" style="margin-top:0;padding-top:0;border-top:0">
+        <span>© <span class="cs-year"></span> Congo Stay · Mboté Congo</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <a href="../congo-trip/index.html" style="color:var(--accent);font-weight:600">Réserver un trajet (CongoTrip) ↗</a>
+          <a href="../index.html" style="color:var(--accent);font-weight:600">Retour sur Mboté Congo ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

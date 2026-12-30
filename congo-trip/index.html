@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CongoTrip — Voyages en bus et avion en République du Congo</title>
+  <meta name="description" content="Compare les compagnies de bus et aériennes au Congo et réserve ton trajet sur CongoTrip avec billet électronique immédiat.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CongoTrip — Voyages en bus et avion en République du Congo">
+  <meta property="og:description" content="Voyage entre Brazzaville, Pointe-Noire, Oyo, Ouesso, Dolisie et Nkayi.">
+  <link rel="icon" href="logo.svg">
+  <link rel="preload" as="image" href="assets/hero-family.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/companies.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <header class="ct-header">
+    <div class="container ct-header-inner">
+      <a class="ct-brand" href="index.html">
+        <img src="logo.svg" alt="">
+        <span>CongoTrip</span>
+      </a>
+      <nav class="ct-nav" aria-label="Navigation principale">
+        <a href="index.html#agences" class="is-active">Agences</a>
+        <a href="reserver.html">Réservation</a>
+        <a href="billets.html">Mes billets<span data-ticket-count></span></a>
+        <a href="../congo-stay/index.html">Congo Stay ↗</a>
+        <a href="../index.html">Mboté Congo ↗</a>
+      </nav>
+      <a class="ct-btn ct-btn--primary ct-header-action" href="reserver.html">Réserver un trajet</a>
+      <button type="button" class="ct-menu-btn" id="ct-menu-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="ct-mobile-drawer" id="ct-mobile-drawer">
+      <div class="container">
+        <nav aria-label="Menu mobile">
+          <a href="index.html#agences">Agences</a>
+          <a href="reserver.html">Réservation</a>
+          <a href="billets.html">Mes billets<span data-ticket-count></span></a>
+          <a href="../congo-stay/index.html">Congo Stay (Logements) ↗</a>
+          <a href="../index.html">Mboté Congo ↗</a>
+        </nav>
+        <a class="ct-btn ct-btn--primary ct-btn--full" href="reserver.html">Réserver un trajet</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="ct-hero" aria-labelledby="ct-hero-title">
+      <img class="ct-hero-bg" src="assets/hero-family.jpg" alt="Famille souriante avec ses valises partant en voyage" referrerpolicy="no-referrer" fetchpriority="high">
+      <div class="ct-hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="ct-hero-content">
+          <p class="ct-kicker">Bus interurbains &amp; vols intérieurs · République du Congo</p>
+          <h1 id="ct-hero-title">Partez l’esprit libre partout au Congo.</h1>
+          <p class="ct-lede">Compare les principales compagnies de bus et lignes aériennes nationales, choisis ton horaire et obtiens ton billet électronique en quelques étapes.</p>
+          <div class="ct-hero-actions">
+            <a class="ct-btn ct-btn--amber" href="reserver.html">Réserver un trajet →</a>
+            <a class="ct-btn ct-btn--ghost" href="#agences">Voir les compagnies</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ct-section" aria-labelledby="ct-modes-title">
+      <div class="container">
+        <div class="ct-section-head">
+          <div>
+            <h2 id="ct-modes-title">Deux façons de voyager.</h2>
+            <p>Choisis la rapidité des liaisons aériennes ou le confort des grands axes routiers congolais.</p>
+          </div>
+        </div>
+        <div class="ct-modes-grid">
+          <a class="ct-mode-card" href="reserver.html?mode=avion">
+            <img src="assets/flight-congo.jpg" alt="Avion de ligne prêt au décollage au Congo" referrerpolicy="no-referrer" loading="lazy">
+            <div class="ct-mode-body">
+              <span class="ct-mode-meta">3 compagnies · Dès 65 000 FCFA</span>
+              <h3>Voyage par avion</h3>
+              <p>ECAir, TAC et Canadian Airways Congo entre Brazzaville, Pointe-Noire, Oyo et Ouesso.</p>
+              <span class="ct-mode-cta">Choisir un vol →</span>
+            </div>
+          </a>
+          <a class="ct-mode-card" href="reserver.html?mode=bus">
+            <img src="assets/bus-route.jpg" alt="Autocar de voyage sur une route tropicale au Congo" referrerpolicy="no-referrer" loading="lazy">
+            <div class="ct-mode-body">
+              <span class="ct-mode-meta">3 compagnies · Dès 10 500 FCFA</span>
+              <h3>Voyage par bus</h3>
+              <p>Océan du Nord, Nzoko Transport et Transbony Voyages sur la RN1 et la RN2.</p>
+              <span class="ct-mode-cta">Choisir un bus →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ct-section ct-section--tint" id="agences" aria-labelledby="ct-agencies-title">
+      <div class="container">
+        <div class="ct-section-head">
+          <div>
+            <h2 id="ct-agencies-title">Nos agences et compagnies.</h2>
+            <p>Sélectionne directement la compagnie de ton choix pour lancer la réservation étape par étape.</p>
+          </div>
+          <div class="ct-segments" id="ct-mode-filters" role="group" aria-label="Filtrer par mode de transport">
+            <button type="button" class="ct-seg-btn is-active" data-mode-filter="all">Toutes (6)</button>
+            <button type="button" class="ct-seg-btn" data-mode-filter="avion">Avion (3)</button>
+            <button type="button" class="ct-seg-btn" data-mode-filter="bus">Bus (3)</button>
+          </div>
+        </div>
+        <div class="ct-agencies-grid" id="ct-agencies-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="ct-section">
+      <div class="container">
+        <div class="ct-stay-banner">
+          <div>
+            <h2>Besoin d’un hébergement à l’arrivée ?</h2>
+            <p>Complète ton trajet avec un hôtel, une auberge ou un lodge sélectionné sur <strong>Congo Stay</strong> à Brazzaville, Pointe-Noire, Oyo ou Ouesso.</p>
+          </div>
+          <a class="ct-btn ct-btn--amber" href="../congo-stay/index.html">Découvrir Congo Stay ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ct-footer">
+    <div class="container">
+      <div class="ct-footer-grid">
+        <div>
+          <a class="ct-brand" href="index.html">
+            <img src="logo.svg" alt="">
+            <span>CongoTrip</span>
+          </a>
+          <p style="margin-top:10px;color:var(--muted);max-width:38ch;font-size:14px">Plateforme de réservation de trajets en bus et avion reliée à Mboté Congo et Congo Stay.</p>
+        </div>
+        <div>
+          <h3>CongoTrip</h3>
+          <div class="ct-footer-links">
+            <a href="index.html#agences">Agences de voyage</a>
+            <a href="reserver.html">Réserver un trajet</a>
+            <a href="billets.html">Mes billets</a>
+          </div>
+        </div>
+        <div>
+          <h3>Écosystème</h3>
+          <div class="ct-footer-links">
+            <a href="../index.html">Mboté Congo — Tourisme</a>
+            <a href="../congo-stay/index.html">Congo Stay — Logements</a>
+            <a href="../infos-pratiques.html">Infos pratiques</a>
+          </div>
+        </div>
+      </div>
+      <div class="ct-footer-bottom">
+        <span>© <span class="ct-year"></span> CongoTrip · Mboté Congo</span>
+        <span>République du Congo</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

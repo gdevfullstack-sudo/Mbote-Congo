@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Congo Stay — Hôtels, auberges et séjours au Congo</title>
+  <meta name="description" content="Découvre et réserve des hôtels, auberges, lodges et maisons d’hôtes à Brazzaville, Pointe-Noire, Oyo et Ouesso sur Congo Stay.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Congo Stay — Hôtels, auberges et séjours au Congo">
+  <meta property="og:description" content="Sélection d’hébergements de référence en République du Congo.">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/stays.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <header class="cs-header">
+    <div class="container cs-header-inner">
+      <a class="cs-brand" href="index.html">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 23V12a9 9 0 0 1 18 0v11" />
+          <path d="M3 23h22" />
+          <path d="M10 23v-6a4 4 0 0 1 8 0v6" />
+        </svg>
+        <span>Congo Stay</span>
+      </a>
+      <nav class="cs-nav" aria-label="Navigation principale">
+        <a href="index.html#catalogue" class="is-active">Hébergements</a>
+        <a href="index.html#villes">Villes</a>
+        <a href="reservations.html">Mes réservations<span data-res-count></span></a>
+        <a href="../congo-trip/index.html">CongoTrip ↗</a>
+        <a href="../index.html">Mboté Congo ↗</a>
+      </nav>
+      <a class="cs-btn cs-btn--primary cs-header-action" href="#catalogue">Choisir un séjour</a>
+      <button type="button" class="cs-menu-btn" id="cs-menu-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="cs-mobile-drawer" id="cs-mobile-drawer">
+      <div class="container">
+        <nav aria-label="Menu mobile">
+          <a href="index.html#catalogue">Hébergements</a>
+          <a href="index.html#villes">Villes</a>
+          <a href="reservations.html">Mes réservations<span data-res-count></span></a>
+          <a href="../congo-trip/index.html">CongoTrip (Bus &amp; Avion) ↗</a>
+          <a href="../index.html">Retour à Mboté Congo ↗</a>
+        </nav>
+        <a class="cs-btn cs-btn--primary cs-btn--full" href="#catalogue">Choisir un séjour</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <div class="cs-hero-grid">
+          <div class="cs-hero-copy">
+            <p class="cs-kicker">Brazzaville · Pointe-Noire · Oyo · Ouesso</p>
+            <h1>Trouve ton séjour au cœur du Congo.</h1>
+            <p class="cs-lede">Hôtels de référence, lodges au bord de l’eau, auberges centrales et maisons d’hôtes soigneusement sélectionnés pour voyager sereinement.</p>
+            <div class="cs-hero-actions">
+              <a class="cs-btn cs-btn--primary" href="#catalogue">Explorer les adresses</a>
+              <a class="cs-btn cs-btn--outline" href="../index.html">Découvrir les sites sur Mboté Congo</a>
+            </div>
+          </div>
+          <div class="cs-hero-media">
+            <img src="assets/stays/grand-hotel-kintele.jpg" alt="Grand Hôtel de Kintélé au crépuscule à Brazzaville" referrerpolicy="no-referrer" fetchpriority="high">
+            <div class="cs-hero-caption">
+              <strong>Grand Hôtel de Kintélé</strong>
+              <span class="tabular">Brazzaville · Dès 110 000 FCFA / nuit</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="cs-search-strip" id="cs-search-form" role="search" aria-label="Rechercher un hébergement">
+          <div class="cs-field">
+            <label for="cs-search-q">Nom ou quartier</label>
+            <input id="cs-search-q" type="search" placeholder="Ex. Radisson, Corniche, Alima…">
+          </div>
+          <div class="cs-field">
+            <label for="cs-search-city">Ville</label>
+            <select id="cs-search-city">
+              <option value="">Toutes les villes</option>
+              <option value="brazzaville">Brazzaville</option>
+              <option value="pointe-noire">Pointe-Noire</option>
+              <option value="oyo">Oyo</option>
+              <option value="ouesso">Ouesso</option>
+            </select>
+          </div>
+          <div class="cs-field">
+            <label for="cs-search-type">Type</label>
+            <select id="cs-search-type">
+              <option value="">Tous les types</option>
+              <option value="hotel">Hôtel</option>
+              <option value="auberge">Auberge</option>
+              <option value="lodge">Lodge</option>
+              <option value="maison-dhotes">Maison d’hôtes</option>
+            </select>
+          </div>
+          <div class="cs-field">
+            <label for="cs-sort-quick">Tri rapide</label>
+            <select id="cs-sort-quick" onchange="document.getElementById('cs-sort').value=this.value;document.getElementById('cs-sort').dispatchEvent(new Event('change'))">
+              <option value="recommended">Recommandés</option>
+              <option value="price-asc">Prix croissant</option>
+              <option value="price-desc">Prix décroissant</option>
+            </select>
+          </div>
+          <button type="submit" class="cs-btn cs-btn--primary">Rechercher</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="cs-section" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="container">
+        <div class="cs-section-head">
+          <div>
+            <h2 id="catalogue-title">Nos hébergements.</h2>
+            <p>Compare les adresses par ville, standing et budget indicatif en FCFA.</p>
+          </div>
+        </div>
+
+        <div class="cs-toolbar">
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <div class="cs-segments" id="cs-city-filters" role="group" aria-label="Filtrer par ville"></div>
+            <div class="cs-segments" id="cs-type-filters" role="group" aria-label="Filtrer par type"></div>
+          </div>
+          <div class="cs-toolbar-right">
+            <span class="cs-count tabular" id="cs-results-count">—</span>
+            <select class="cs-sort" id="cs-sort" aria-label="Trier les hébergements">
+              <option value="recommended">Recommandés</option>
+              <option value="price-asc">Prix croissant</option>
+              <option value="price-desc">Prix décroissant</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="cs-grid" id="cs-stays-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="cs-section cs-section--sand" id="villes" aria-labelledby="cities-title">
+      <div class="container">
+        <div class="cs-section-head">
+          <div>
+            <h2 id="cities-title">Explorer par destination.</h2>
+            <p>Quatre villes clés de la République du Congo pour préparer ton itinéraire.</p>
+          </div>
+        </div>
+        <div class="cs-city-grid" id="cs-city-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="container">
+      <div class="cs-footer-grid">
+        <div>
+          <a class="cs-brand" href="index.html"><span>Congo Stay</span></a>
+          <p style="margin-top:10px;color:var(--muted);max-width:38ch;font-size:14px">Plateforme d’hébergement reliée au portail touristique Mboté Congo. Tarifs affichés à titre indicatif en FCFA.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <div class="cs-footer-links">
+            <a href="index.html#catalogue">Hébergements</a>
+            <a href="index.html#villes">Villes</a>
+            <a href="reservations.html">Mes réservations</a>
+          </div>
+        </div>
+        <div>
+          <h3>Écosystème</h3>
+          <div class="cs-footer-links">
+            <a href="../congo-trip/index.html">CongoTrip — Bus &amp; Avion</a>
+            <a href="../index.html">Mboté Congo — Accueil</a>
+            <a href="../sites.html">Sites à découvrir</a>
+            <a href="../infos-pratiques.html">Infos pratiques</a>
+          </div>
+        </div>
+      </div>
+      <div class="cs-footer-bottom">
+        <span>© <span class="cs-year"></span> Congo Stay · Mboté Congo</span>
+        <span>République du Congo</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
